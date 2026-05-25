@@ -1,8 +1,9 @@
-// @ts-check
 import { defineConfig } from 'astro/config';
 
-// https://astro.build/config
 export default defineConfig({
+  // Format: 'https://<username>.github.io'
   site: 'https://github.io',
-  base: 'zyxart',
+  
+  // Format: '/<nama-repositori>/' (Wajib pakai garis miring di awal dan akhir)
+  base: '/zyxart/',
 });
